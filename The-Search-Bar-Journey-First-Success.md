@@ -15,10 +15,10 @@ Now the search function looks like this :
 
 On the webpage, it results like this : 
 For defined documents : 
-NOT IMPLEMENTED: Search Page: { _id: new ObjectId("6298234d41277035e0cd927e"), title: "The Wise Man's Fear (The Kingkiller Chronicle, #2)", author: new ObjectId("6298234c41277035e0cd926c"), summary: 'Picking up the tale of Kvothe Kingkiller once again, we follow him into exile, into political intrigue, courtship, adventure, love and magic... and further along the path that has turned Kvothe, the mightiest magician of his age, a legend in his own time, into Kote, the unassuming pub landlord.', isbn: '9788401352836', genre: [ new ObjectId("6298234d41277035e0cd9277") ], __v: 0 }
+> NOT IMPLEMENTED: Search Page: { _id: new ObjectId("6298234d41277035e0cd927e"), title: "The Wise Man's Fear (The Kingkiller Chronicle, #2)", author: new ObjectId("6298234c41277035e0cd926c"), summary: 'Picking up the tale of Kvothe Kingkiller once again, we follow him into exile, into political intrigue, courtship, adventure, love and magic... and further along the path that has turned Kvothe, the mightiest magician of his age, a legend in his own time, into Kote, the unassuming pub landlord.', isbn: '9788401352836', genre: [ new ObjectId("6298234d41277035e0cd9277") ], __v: 0 }
 
 For undefined documents:
-NOT IMPLEMENTED: Search Page: 
+> NOT IMPLEMENTED: Search Page: 
 
 (Yes, nothing.)
 
